@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Firedrake
+*.cache/
+*.h5
+*.pvd
+*.vtu
+*.xdmf
+
+# Output files
+*.png
+*.pdf
+*.txt
+*.log
+
+# OS
+.DS_Store
